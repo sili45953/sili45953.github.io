@@ -1,2 +1,3 @@
 User-agent: *
-Allow:/
+Allow: /
+Sitemap: https://sili45953.github.io/sitemap.xml
